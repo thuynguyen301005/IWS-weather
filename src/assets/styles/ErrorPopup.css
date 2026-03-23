@@ -1,0 +1,48 @@
+.error-popup {
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 400px;  /* Tăng chiều rộng */
+    max-width: 90%; /* Đảm bảo không bị tràn màn hình */
+    background-color: rgba(255, 0, 0, 0.95);
+    color: white;
+    padding: 20px 25px;
+    border-radius: 12px;
+    box-shadow: 0 6px 15px rgba(0, 0, 0, 0.3);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    font-size: 18px; /* Tăng kích thước chữ */
+    font-weight: bold;
+    z-index: 1000;
+}
+
+/* Làm tối nền khi popup xuất hiện */
+.error-overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.6);
+    z-index: 999;
+}
+
+/* Cải thiện nút đóng */
+.error-popup button {
+    background: white;
+    color: red;
+    border: none;
+    padding: 8px 15px;
+    cursor: pointer;
+    border-radius: 6px;
+    font-size: 16px;
+    margin-top: 10px;
+    transition: all 0.3s ease;
+}
+
+.error-popup button:hover {
+    background: #ffcccc;
+}

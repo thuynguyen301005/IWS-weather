@@ -1,0 +1,30 @@
+/* CurrentWeatherContainer.css
+   SAVE TO: src/assets/styles/CurrentWeatherContainer.css
+   
+   All visual styles are in HomePage.css.
+   This file only RESETS old rules that would conflict.
+*/
+
+/* Kill old current-weather-container layout */
+.current-weather-container {
+  all: unset !important;
+  display: contents !important;
+}
+
+/* Kill old .current-weather flex row */
+.current-weather {
+  display: contents !important;
+}
+
+/* These are styled by HomePage.css */
+.current-weather-wrapper,
+.weather-overview-box,
+.weather-highlights-box,
+.weather-overview,
+.small-container,
+.header-container,
+.icon-picture,
+.weather-value,
+.weather-status {
+  /* let HomePage.css handle everything */
+}

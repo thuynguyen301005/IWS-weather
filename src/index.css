@@ -1,0 +1,28 @@
+/* index.css
+   SAVE TO: src/index.css
+*/
+@import url("https://fonts.googleapis.com/css2?family=Nunito:wght@400;500;600;700;800;900&display=swap");
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+  font-family: "Nunito", sans-serif;
+  background: #0a1929;
+  color: #fff;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* Bootstrap overrides */
+.navbar.bg-body-tertiary {
+  background-color: #0d2137 !important;
+}
+.navbar-brand {
+  color: #fff !important;
+}

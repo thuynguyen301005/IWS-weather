@@ -1,0 +1,31 @@
+/* MapContainer.css — Fixed responsive map sizing */
+
+.map-container {
+  width: 100%;
+  height: 100%;
+  background: #0a1929;
+  border: none;
+  padding: 0;
+  position: relative;
+  border-radius: 18px;
+  overflow: hidden;
+}
+
+/* map-wrap phải fill hết .map-inner (position: relative) */
+.map-wrap {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  border-radius: 18px;
+  overflow: hidden;
+}
+
+/* .map (div ref của MapTiler) cũng phải fill hết */
+.map {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  border-radius: 18px;
+}

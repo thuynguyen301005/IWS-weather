@@ -1,0 +1,116 @@
+/* ForecastContainer.css — Weather App Dark Theme
+   SAVE TO: src/assets/styles/ForecastContainer.css
+*/
+@import url("https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800;900&display=swap");
+
+/* The forecast-container is now rendered inside .seven-card in the new layout.
+   These styles are kept for ForecastDayDetails modal compatibility. */
+
+.forecast-container {
+  background: transparent !important;
+  border: none !important;
+  box-shadow: none !important;
+  padding: 0 !important;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  font-family: "Nunito", sans-serif;
+}
+
+/* Day details modal */
+.forecast-day-modal {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.6);
+  backdrop-filter: blur(4px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 3000;
+}
+.forecast-day-modal-content {
+  background: #0d1c2e;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 20px;
+  width: 90%;
+  max-width: 400px;
+  overflow: hidden;
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.5);
+  font-family: "Nunito", sans-serif;
+}
+.forecast-day-modal-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 18px 22px;
+  background: linear-gradient(135deg, #0f2744 0%, #162d4a 100%);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+}
+.forecast-day-modal-header h2 {
+  margin: 0;
+  font-size: 1.1rem;
+  font-weight: 900;
+  color: #f5a623;
+}
+.forecast-day-modal-close {
+  background: rgba(255, 255, 255, 0.1);
+  border: none;
+  color: rgba(255, 255, 255, 0.6);
+  font-size: 1rem;
+  width: 30px;
+  height: 30px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+.forecast-day-modal-close:hover {
+  background: rgba(245, 166, 35, 0.2);
+  color: #fff;
+  transform: rotate(90deg);
+}
+.forecast-day-modal-body {
+  padding: 20px 22px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+.forecast-day-modal-item {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 11px 14px;
+  background: rgba(255, 255, 255, 0.05);
+  border: 1px solid rgba(255, 255, 255, 0.07);
+  border-radius: 13px;
+  transition: transform 0.2s;
+}
+.forecast-day-modal-item:hover {
+  transform: translateX(4px);
+}
+.forecast-day-modal-icon {
+  font-size: 1.4rem;
+  width: 42px;
+  height: 42px;
+  background: rgba(255, 255, 255, 0.07);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+.forecast-day-modal-info {
+  flex: 1;
+}
+.forecast-day-modal-label {
+  font-size: 0.78rem;
+  color: rgba(255, 255, 255, 0.45);
+  margin-bottom: 3px;
+}
+.forecast-day-modal-value {
+  font-size: 1.1rem;
+  font-weight: 900;
+  color: #fff;
+}
